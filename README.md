@@ -19,7 +19,7 @@ Bem-vindo ao **PintinhoPiu**, meu primeiro projeto criado por mim e desenvolvido
 
 ## 👤 Autor  
 - **Laura Copetti**  
-- [GitHub](https://github.com/SEU-USUARIO) | [LinkedIn](https://linkedin.com/in/SEU-LINKEDIN)  
+- [GitHub](https://github.com/LauraCopetti) | [LinkedIn](https://www.linkedin.com/in/laura-copetti-649094238)  
 
 
 Divirta-se tentando bater seu próprio recorde e veja até onde o PintinhoPiu consegue chegar sem virar nugget!
